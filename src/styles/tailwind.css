@@ -1,0 +1,5 @@
+/* Prefix keeps Tailwind utilities from colliding with existing class names.
+   Preflight is omitted to preserve the original portfolio's typography. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw);
