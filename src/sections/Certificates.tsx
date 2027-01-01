@@ -20,7 +20,7 @@ const samples: Certificate[] = Array.from({ length: 7 }, (_, i) => ({
 }));
 
 const items = certificates.length
-  ? [...certificates].sort((a, b) => b.year - a.year)
+  ? [...certificates]
   : samples;
 
 export default function Certificates() {
@@ -107,9 +107,6 @@ export default function Certificates() {
               </button>
               <div className="cert-caption">
                 <strong>{item.title}</strong>
-                <span>
-                  {item.year ? `${item.issuer} · ${item.year}` : item.issuer}
-                </span>
               </div>
             </article>
           ))}
